@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    <nav class="bg-brown-900 p-4 text-while bg-white">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-xl font-semibold">
+                <img src="my brand.png" alt="brand_logo" class="w-32 h-50 sm:w-20 md:w-20 lg:w-20">
+            </div>
+            <ul class="flex space-x-6">
+                <li><a href="#top-drinks" class="hover:text-yellow-400 text-brown-900">Top Drinks</a></li>
+                <li><a href="#feedback" class="hover:text-yellow-400 text-brown-900">Feedback</a></li>
+                <li><a href="#contact" class="hover:text-yellow-400 text-brown-900">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+        <!-- Hero Section -->
+    <section class="hero relative bg-cover bg-center h-screen flex flex-col justify-center items-left text-left text-white" 
+            style="background-image: url('hero class section.png');">
+        
+        <!-- Overlay for darker effect -->
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+
+        <!-- Hero content -->
+        <div class="relative z-10 px-4">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4">Welcome to Our Coffee Shop</h1>
+            <p class="text-xl md:text-2xl mb-6">Crafting the best coffee, brewing stories</p>
+            <a href="#top-drinks" class="px-6 py-3 bg-yellow-400 text-brown-900 font-semibold rounded-full hover:bg-yellow-500 transition">Explore Our Drinks</a>
+        </div>
+    </section>
+
+    <!-- Top Drinks -->
+    <section id="top-drinks" class="relative py-12 px-4 text-center overflow-hidden">
+    <!-- Decorative elements -->
+    <img src="coffee bean flow.png" alt="decorations up"
+        class="absolute top-0 -right-12 w-35 z-0">
+
+    <h2 class="text-3xl font-semibold mb-8">Top Drinks</h2>
+    <div class="flex flex-wrap justify-center gap-6 relative z-10">
+        <div class="bg-white p-4 rounded-lg shadow-lg max-w-xs">
+        <img src="americano.jpg" alt="Americano" class="w-full h-44 object-cover rounded-md">
+        <h3 class="text-xl font-semibold mt-4">Iced Americano</h3>
+        <p class="text-gray-700">$3.00</p>
+        </div>
+        <div class="bg-white p-4 rounded-lg shadow-lg max-w-xs">
+        <img src="iced-latte.jpg" alt="Iced Latte" class="w-full h-44 object-cover rounded-md">
+        <h3 class="text-xl font-semibold mt-4">Iced Latte</h3>
+        <p class="text-gray-700">$3.50</p>
+        </div>
+        <div class="bg-white p-4 rounded-lg shadow-lg max-w-xs">
+        <img src="expresso.jpg" alt="Espresso" class="w-full h-44 object-cover rounded-md">
+        <h3 class="text-xl font-semibold mt-4">Hot Espresso</h3>
+        <p class="text-gray-700">$2.50</p>
+        </div>
+    </div>
+    </section>
+
+    <!-- ===== BEGIN REPLACE: HOT DRINK TYPES (AUTO-SCROLL RELOOP) ===== -->
+    <section id="hot-drink-types" class="relative py-12 px-4 text-center overflow-hidden bg-red-800">
+    <!-- Decorative elements -->
+    <img src="bian up.png" alt="Coffee Beans"
+        class="absolute top-0 left-0 w-32 z-0 pointer-events-none">
+    <img src="bian down.png" alt="Coffee Leaf"
+        class="absolute bottom-0 right-0 w-40 z-0 pointer-events-none">  
+
+    <h2 class="text-3xl font-semibold mb-8 relative z-10 text-white">Hot Drink Types</h2>
+
+    <!-- Auto-scroll container -->
+    <div class="relative z-10 overflow-hidden">
+        <div class="scroll-track flex gap-6">
+        
+        <!-- Cards -->
+        <div class="bg-white p-4 rounded-lg shadow-lg w-60 flex-shrink-0">
+            <img src="americano.jpg" alt="Americano" class="w-full h-44 object-cover rounded-md">
+            <h3 class="text-xl font-semibold mt-4">Americano</h3>
+            <p class="text-gray-700">$3.00</p>
+        </div>
+
+        <div class="bg-white p-4 rounded-lg shadow-lg w-60 flex-shrink-0">
+            <img src="Hot%20drink%20types/Coconut-Latte-Recipe-225x225.jpg" alt="Coconut Latte" class="w-full h-44 object-cover rounded-md">
+            <h3 class="text-xl font-semibold mt-4">Coconut Latte</h3>
+            <p class="text-gray-700">$3.50</p>
+        </div>
+
+        <div class="bg-white p-4 rounded-lg shadow-lg w-60 flex-shrink-0">
+            <img src="espresso.jpg" alt="Espresso" class="w-full h-44 object-cover rounded-md">
+            <h3 class="text-xl font-semibold mt-4">Espresso</h3>
+            <p class="text-gray-700">$2.50</p>
+        </div>
+
+        <div class="bg-white p-4 rounded-lg shadow-lg w-60 flex-shrink-0">
+            <img src="Hot%20drink%20types/cappuccino.jpg" alt="Cappuccino" class="w-full h-44 object-cover rounded-md">
+            <h3 class="text-xl font-semibold mt-4">Cappuccino</h3>
+            <p class="text-gray-700">$4.00</p>
+        </div>
+
+        <div class="bg-white p-4 rounded-lg shadow-lg w-60 flex-shrink-0">
+            <img src="Hot%20drink%20types/Mocha-Latte.jpeg" alt="Mocha Latte" class="w-full h-44 object-cover rounded-md">
+            <h3 class="text-xl font-semibold mt-4">Mocha Latte</h3>
+            <p class="text-gray-700">$4.50</p>
+        </div>
+        <!-- /Cards -->
+        </div>
+    </div>
+    </section>
+
+    <section id="feedback" class="bg-gray-200 py-12 px-4 text-center">
+        <h2 class="text-3xl font-semibold mb-8">What Our Customers Say</h2>
+        <div class="max-w-3xl mx-auto">
+            <blockquote class="bg-white p-6 rounded-lg shadow-lg mb-6">
+                <p>"Best coffee I've had in years! Will definitely come back."</p>
+                <footer class="mt-4 text-gray-600">- John Doe</footer>
+            </blockquote>
+            <blockquote class="bg-white p-6 rounded-lg shadow-lg">
+                <p>"The ambiance and the coffee are perfect. Highly recommend."</p>
+                <footer class="mt-4 text-gray-600">- Jane Smith</footer>
+            </blockquote>
+        </div>
+    </section>
+
+    <footer class="bg-brown-900 text-brown-900 py-4 text-center">
+        <p>&copy; 2025 Porheng Coffee Shop | All rights reserved.</p>
+    </footer>
+
+    <style>
+    /* ===== BEGIN REPLACE: HOT DRINK TYPES STYLE ===== */
+    .scroll-track {
+        animation: reloop 25s linear infinite;
+        will-change: transform;
+    }
+    @keyframes reloop {
+        0%   { transform: translateX(0); }
+        100% { transform: translateX(-100%); } /* scrolls all cards out, then snaps back */
+    }
+
+    /* Accessibility: stop animation if user prefers reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+        .scroll-track { animation: none; transform: none; }
+    }
+    /* ===== END REPLACE: HOT DRINK TYPES STYLE ===== */
+    </style>
+</body>
+</html>
